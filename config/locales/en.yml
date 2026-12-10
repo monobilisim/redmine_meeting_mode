@@ -1,0 +1,5 @@
+en:
+  label_meeting_mode: "Meeting mode"
+  label_meeting_mode_on: "✓ Meeting mode"
+  notice_meeting_mode_enabled: "Meeting mode is on: private notes are hidden."
+  notice_meeting_mode_disabled: "Meeting mode is off: private notes are shown again."

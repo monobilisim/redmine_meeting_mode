@@ -1,0 +1,5 @@
+tr:
+  label_meeting_mode: "Toplantı modu"
+  label_meeting_mode_on: "✓ Toplantı modu"
+  notice_meeting_mode_enabled: "Toplantı modu açık: özel notlar gizleniyor."
+  notice_meeting_mode_disabled: "Toplantı modu kapalı: özel notlar yeniden gösteriliyor."
