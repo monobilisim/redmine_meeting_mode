@@ -49,6 +49,7 @@ class MeetingModeIssuesTest < Redmine::ControllerTest
     assert_select "#change-#{@own_private.id}", 1
     assert_select "#change-#{@public.id}", 1
     assert_select 'a.meeting-mode-toggle svg use[href*="plugin_assets/redmine_meeting_mode/icons"][href$="#icon--screen-share"]'
+    assert_select 'head link[rel=stylesheet][href*="plugin_assets/redmine_meeting_mode/meeting_mode"]'
   end
 
   def test_meeting_mode_hides_all_private_notes_including_own

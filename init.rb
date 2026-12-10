@@ -2,6 +2,7 @@
 
 require_relative 'lib/redmine_meeting_mode'
 require_relative 'lib/redmine_meeting_mode/patches'
+require_relative 'lib/redmine_meeting_mode/hooks'
 
 Redmine::Plugin.register :redmine_meeting_mode do
   name 'Redmine Meeting Mode'

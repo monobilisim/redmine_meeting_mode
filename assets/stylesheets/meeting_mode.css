@@ -1,0 +1,13 @@
+/* Size and colour the menu icon like the surrounding text, so it matches
+   themes that draw the other account menu icons with an icon font. */
+a.meeting-mode-toggle svg.icon-svg {
+  width: 1.1em;
+  height: 1.1em;
+  stroke: currentColor;
+  stroke-width: 2;
+  vertical-align: -0.18em;
+}
+
+a.meeting-mode-toggle span.icon-label {
+  margin-left: 4px;
+}
