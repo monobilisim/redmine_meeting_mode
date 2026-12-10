@@ -15,7 +15,7 @@ Redmine::Plugin.register :redmine_meeting_mode do
        {controller: 'meeting_mode', action: 'toggle'},
        caption: proc { RedmineMeetingMode.menu_caption },
        html: {method: 'post', class: 'meeting-mode-toggle'},
-       icon: 'screen-share', plugin: :redmine_meeting_mode,
+       icon: 'eye-off', plugin: :redmine_meeting_mode,
        if: proc { User.current.logged? },
        before: :my_account
 end
