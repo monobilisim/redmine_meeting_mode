@@ -5,7 +5,7 @@ sharing your screen with a customer in a meeting.
 
 ## Usage
 
-Click **Meeting mode** in the top-right account menu (next to "My account" / "Sign out").
+Click **Meeting mode** in the top-right account menu, just before "My account".
 While it is on, the menu item shows **✓ Meeting mode**. Click it again to turn it off.
 
 The setting is saved in your user preferences, so it stays on across pages, browser tabs and

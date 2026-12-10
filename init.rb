@@ -15,7 +15,7 @@ Redmine::Plugin.register :redmine_meeting_mode do
        caption: proc { RedmineMeetingMode.menu_caption },
        html: {method: 'post', class: 'meeting-mode-toggle'},
        if: proc { User.current.logged? },
-       before: :logout
+       before: :my_account
 end
 
 # Redmine 6+ already runs plugin init.rb files inside a to_prepare block,
