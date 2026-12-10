@@ -39,6 +39,8 @@ Redmine fails to start with `Redmine::PluginNotFound`:
 ```
 cd /opt/redmine/plugins
 git clone https://github.com/monobilisim/redmine_meeting_mode.git
+cd /opt/redmine
+RAILS_ENV=production bin/rails assets:precompile   # menu icon
 systemctl restart puma
 ```
 
