@@ -2,14 +2,6 @@
 <!-- Icon from Tabler Icons (https://tabler.io/icons), MIT License, as used by Redmine core. -->
 <svg xmlns="http://www.w3.org/2000/svg" class="icon--sprite">
   <defs>
-    <symbol viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" id="icon--screen-share">
-      <path d="M21 12v3a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1h9"/>
-      <path d="M7 20l10 0"/>
-      <path d="M9 16l0 4"/>
-      <path d="M15 16l0 4"/>
-      <path d="M17 4h4v4"/>
-      <path d="M16 9l5 -5"/>
-    </symbol>
     <symbol viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" id="icon--eye-off">
       <path d="M10.585 10.587a2 2 0 0 0 2.829 2.828"/>
       <path d="M16.681 16.673a8.717 8.717 0 0 1 -4.681 1.327c-3.6 0 -6.6 -2 -9 -6c1.272 -2.12 2.712 -3.678 4.32 -4.674m2.86 -1.146a9.055 9.055 0 0 1 1.82 -.18c3.6 0 6.6 2 9 6c-.666 1.11 -1.379 2.067 -2.138 2.87"/>
